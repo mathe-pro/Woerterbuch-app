@@ -1,0 +1,23 @@
+MEIN WÖRTERBUCH – Testversion 0.1
+
+PC: ZIP entpacken. Falls Python installiert ist, im Ordner ein Terminal öffnen und
+py -m http.server 8000
+ ausführen. Im Browser http://localhost:8000 öffnen. Alternativ VS Code Live Server verwenden.
+
+IPAD / ANDROID:
+1. Auf github.com anmelden und ein öffentliches Repository erstellen.
+2. Alle Dateien aus diesem Ordner über Add file > Upload files hochladen und Commit wählen.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Die angezeigte HTTPS-Adresse auf dem iPad in Safari öffnen.
+5. Teilen > Zum Home-Bildschirm > Hinzufügen (als Web-App öffnen, falls angeboten).
+6. App über das Symbol öffnen, auf Offline-Bereitschaft warten. Flugmodus aktivieren,
+   App schliessen und erneut öffnen. Ein Wort erfassen und erneut öffnen.
+Android: Chrome-Menü > App installieren / Zum Startbildschirm hinzufügen.
+
+Daten bleiben im jeweiligen Browser bzw. in der installierten App. Keine Synchronisation.
+Keine persönlichen Backup-Dateien ins öffentliche Repository hochladen!
+Regelmässig JSON-Backup exportieren und in Dateien sichern. JSON-Import ersetzt Daten.
+CSV: erste Zeile Spaltennamen, Semikolon, Komma oder Tabulator als Trennzeichen.
+Die ersten beiden Spalten sind für die Schnellerfassung vorgesehen.
+Bei Code-Updates CACHE in sw.js erhöhen (z.B. woerterbuch-v2), gleiche URL behalten,
+App vollständig schliessen und online erneut öffnen. Vor Updates Backup erstellen.
