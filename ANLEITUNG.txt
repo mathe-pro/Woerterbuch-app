@@ -1,23 +1,12 @@
-MEIN WÖRTERBUCH – Testversion 0.1
+VERSION 0.2 – UPDATE
+1. Auf jedem Gerät vor dem Update ein JSON-Backup exportieren.
+2. ZIP entpacken. Die Dateien im bisherigen Projektordner ersetzen (nicht den .git-Ordner löschen).
+3. Mit Live Server testen, dann Commit und Push zum bisherigen GitHub-Repository.
+4. GitHub Pages abwarten. iPad online öffnen, App vollständig schliessen und erneut öffnen. Bei Bedarf wiederholen, bis Version 0.2 angezeigt wird. Nicht deinstallieren.
+5. Wörter prüfen, danach Flugmodus testen.
 
-PC: ZIP entpacken. Falls Python installiert ist, im Ordner ein Terminal öffnen und
-py -m http.server 8000
- ausführen. Im Browser http://localhost:8000 öffnen. Alternativ VS Code Live Server verwenden.
+Die bisherige Datenbank wird automatisch umgewandelt. Zusätzliche alte Spalten werden als beschriftete Notizen übernommen. Alte Bedeutungsfelder bleiben als je eine Bedeutung erhalten; Notizen werden an Zeilenumbrüchen getrennt. Doppelte Wörter werden zusammengeführt. Eine interne Kopie der alten Daten bleibt unter book-v1-original erhalten. JSON-Backups der Version 0.1 können importiert werden. JSON-Wiederherstellung ersetzt den aktuellen Bestand; CSV fügt hinzu. JSON ist das verlustfreie Backupformat.
 
-IPAD / ANDROID:
-1. Auf github.com anmelden und ein öffentliches Repository erstellen.
-2. Alle Dateien aus diesem Ordner über Add file > Upload files hochladen und Commit wählen.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Die angezeigte HTTPS-Adresse auf dem iPad in Safari öffnen.
-5. Teilen > Zum Home-Bildschirm > Hinzufügen (als Web-App öffnen, falls angeboten).
-6. App über das Symbol öffnen, auf Offline-Bereitschaft warten. Flugmodus aktivieren,
-   App schliessen und erneut öffnen. Ein Wort erfassen und erneut öffnen.
-Android: Chrome-Menü > App installieren / Zum Startbildschirm hinzufügen.
+Bedienung: Wort oben erfassen. Mehrere Funktionen durch Komma trennen. Auf ein Wort in der Tabelle tippen, um weitere Bedeutungen und zugehörige Notizen zu ergänzen. Funktionsspalte über Checkbox einblenden. Thematische Listen entstehen automatisch. # enthält Wörter ohne A-Z-Anfang. Daten bleiben lokal; keine Synchronisation.
 
-Daten bleiben im jeweiligen Browser bzw. in der installierten App. Keine Synchronisation.
-Keine persönlichen Backup-Dateien ins öffentliche Repository hochladen!
-Regelmässig JSON-Backup exportieren und in Dateien sichern. JSON-Import ersetzt Daten.
-CSV: erste Zeile Spaltennamen, Semikolon, Komma oder Tabulator als Trennzeichen.
-Die ersten beiden Spalten sind für die Schnellerfassung vorgesehen.
-Bei Code-Updates CACHE in sw.js erhöhen (z.B. woerterbuch-v2), gleiche URL behalten,
-App vollständig schliessen und online erneut öffnen. Vor Updates Backup erstellen.
+Version 0.2.1: CSV-Import nach Spaltenposition, mit oder ohne Kopfzeile Wort/Bedeutung. Wiederholte Wörter und Bedeutungen werden zusammengeführt. Leere Wortzellen übernehmen das vorherige Wort; bei ebenfalls leerer Bedeutung wird die vorherige Bedeutung übernommen. Spalte 4 optional. UTF-8, Semikolon oder Komma oder Tabulator.
